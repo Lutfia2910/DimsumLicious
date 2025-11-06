@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DIMSUM LICIOUS | Dim_8</title>
+    <meta name="description" content="Dimsum Licious by Dim_8 — 100% daging asli. Menyediakan Dimsum Mentai, Original, Bolognese, Bakar, Goreng, dan Cheese. Terima pesanan!" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+         :root {
+            --maroon-900: #5b1717;
+            --maroon-800: #711c1c;
+            --maroon-700: #8a2323;
+            --maroon-600: #9b2a2a;
+            --gold-300: #ffdf8b;
+            --gold-400: #f7c96b;
+            --gold-500: #e3a94a;
+            --cream: #f9f1e4;
+            --text: #2b2b2b;
+            --white: #ffffff;
+            --shadow: 0 10px 30px rgba(0, 0, 0, .15);
+            --radius: 18px;
+        }
+        
+        * {
+            box-sizing: border-box
+        }
+        
+        html,
+        body {
+            margin: 0
+        }
+        
+        body {
+            font-family: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+            color: var(--cream);
+            background: radial-gradient(1200px 800px at 20% -10%, rgba(255, 255, 255, .05), transparent 60%), radial-gradient(800px 800px at 100% 0%, rgba(255, 255, 255, .05), transparent 60%), linear-gradient(160deg, var(--maroon-900), var(--maroon-700));
+        }
+        
+        a {
+            color: inherit
+        }
+        
+        .container {
+            width: min(1100px, 92%);
+            margin-inline: auto
+        }
+        /* Header / Hero */
+        
+        header {
+            position: relative;
+            padding: 48px 0 24px;
+            overflow: hidden
+        }
+        
+        .hero {
+            display: grid;
+            gap: 22px;
+            grid-template-columns: 1.1fr .9fr;
+            align-items: center
+        }
+        
+        .brand {
+            display: flex;
+            flex-direction: column;
+            gap: 12px
+        }
+        
+        .brand .eyebrow {
+            letter-spacing: .25em;
+            text-transform: uppercase;
+            color: var(--gold-300);
+            font-weight: 600;
+            font-size: .9rem
+        }
+        
+        .brand h1 {
+            margin: 0;
+            font-size: clamp(40px, 7vw, 84px);
+            line-height: 1;
+            font-weight: 800;
+            letter-spacing: .02em
+        }
+        
+        .brand .subtitle {
+            font-size: clamp(18px, 2.5vw, 28px);
+            font-weight: 600;
+            color: var(--gold-300)
+        }
+        
+        .brand .claim {
+            display: inline-block;
+            background: linear-gradient(90deg, var(--gold-400), var(--gold-500));
+            color: #4c2b00;
+            font-weight: 700;
+            padding: .55rem 1rem;
+            border-radius: 999px;
+            box-shadow: var(--shadow)
+        }
+        /* Poster hero (mengganti badge) */
+        
+        .poster img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(255, 255, 255, .12)
+        }
+        /* Section generic */
+        
+        section {
+            padding: 42px 0
+        }
+        
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin: 0 0 18px
+        }
+        
+        .section-title span {
+            background: var(--gold-500);
+            width: 9px;
+            height: 9px;
+            border-radius: 50%
+        }
+        
+        .section-title h2 {
+            margin: 0;
+            font-size: clamp(22px, 3.2vw, 34px);
+            color: var(--gold-300)
+        }
+        /* Menu */
+        
+        .menu {
+            background: rgba(255, 255, 255, .06);
+            border: 1px solid rgba(255, 255, 255, .08);
+            border-radius: var(--radius);
+            padding: 22px;
+            box-shadow: var(--shadow)
+        }
+        
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px
+        }
+        
+        .menu-card {
+            background: linear-gradient(180deg, rgba(255, 255, 255, .08), rgba(255, 255, 255, .02));
+            border: 1px solid rgba(255, 255, 255, .12);
+            border-radius: 16px;
+            padding: 18px 16px;
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            backdrop-filter: blur(6px)
+        }
+        
+        .menu-card svg {
+            flex: none
+        }
+        
+        .menu-card h3 {
+            margin: 0;
+            font-size: 1.05rem;
+            color: #fff
+        }
+        
+        .menu-card p {
+            margin: 4px 0 0;
+            font-size: .9rem;
+            color: rgba(255, 255, 255, .85)
+        }
+        /* CTA */
+        
+        .cta {
+            display: grid;
+            gap: 14px;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            margin-top: 18px
+        }
+        
+        .cta .note {
+            color: var(--cream);
+            opacity: .95
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            border: none;
+            cursor: pointer;
+            text-decoration: none;
+            padding: 14px 18px;
+            border-radius: 14px;
+            font-weight: 700;
+            letter-spacing: .02em;
+            box-shadow: var(--shadow)
+        }
+        
+        .btn-whatsapp {
+            background: #25D366;
+            color: #093913
+        }
+        
+        .btn-call {
+            background: linear-gradient(90deg, var(--gold-400), var(--gold-500));
+            color: #3a2200
+        }
+        /* Info Bar */
+        
+        .infobar {
+            margin-top: 40px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, .06);
+            border: 1px solid rgba(255, 255, 255, .08);
+            padding: 14px 16px;
+            border-radius: var(--radius)
+        }
+        
+        .chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 14px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, .08);
+            border: 1px solid rgba(255, 255, 255, .12)
+        }
+        
+        footer {
+            padding: 28px 0 44px;
+            color: rgba(255, 255, 255, .85);
+            text-align: center
+        }
+        
+        footer a {
+            font-weight: 600;
+            text-decoration: underline
+        }
+        /* Responsive */
+        
+        @media (max-width: 900px) {
+            .hero {
+                grid-template-columns: 1fr
+            }
+            .cta {
+                grid-template-columns: 1fr
+            }
+            .menu-grid {
+                grid-template-columns: 1fr
+            }
+            .poster img {
+                margin-top: 8px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container hero">
+            <div class="brand">
+                <span class="eyebrow">100% daging asli</span>
+                <h1>DIMSUM<br/>LICIOUS</h1>
+                <div class="subtitle">by <span style="font-style:italic">Dim_8</span></div>
+                <span class="claim">Menerima Pesanan</span>
+            </div>
+            <!-- Poster bisnis sebagai hero image (gantikan badge) -->
+            <div class="poster">
+                <img src="Poster.jpeg" alt="Poster Dimsum Licious – 100% Daging Asli, varian menu lengkap" />
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section aria-labelledby="menu-title">
+            <div class="section-title">
+                <span></span>
+                <h2 id="menu-title">Menyediakan</h2>
+            </div>
+
+            <div class="menu">
+                <div class="menu-grid">
+                    <!-- Card 1 -->
+                    <article class="menu-card">
+                        <svg width="42" height="42" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M4 12c0-4 3-7 8-7s8 3 8 7-3 7-8 7-8-3-8-7Z" fill="currentColor" opacity=".15"/><path d="M6 12c0-2.8 2.2-5 6-5s6 2.2 6 5-2.2 5-6 5-6-2.2-6-5Z" stroke="currentColor" stroke-width="1.2"/></svg>
+                        <div>
+                            <h3>Dimsum Mentai</h3>
+                            <p>Saus mentai creamy, gurih & lumer.</p>
+                        </div>
+                    </article>
+                    <!-- Card 2 -->
+                    <article class="menu-card">
+                        <svg width="42" height="42" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M4 12c0-4 3-7 8-7s8 3 8 7-3 7-8 7-8-3-8-7Z" fill="currentColor" opacity=".15"/><path d="M6 12c0-2.8 2.2-5 6-5s6 2.2 6 5-2.2 5-6 5-6-2.2-6-5Z" stroke="currentColor" stroke-width="1.2"/></svg>
+                        <div>
+                            <h3>Dimsum Original</h3>
+                            <p>Rasa klasik daging asli juicy.</p>
+                        </div>
+                    </article>
+                    <!-- Card 3 -->
+                    <article class="menu-card">
+                        <svg width="42" height="42" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M4 12c0-4 3-7 8-7s8 3 8 7-3 7-8 7-8-3-8-7Z" fill="currentColor" opacity=".15"/><path d="M6 12c0-2.8 2.2-5 6-5s6 2.2 6 5-2.2 5-6 5-6-2.2-6-5Z" stroke="currentColor" stroke-width="1.2"/></svg>
+                        <div>
+                            <h3>Dimsum Bolognese</h3>
+                            <p>Twist tomat & daging ala Italia.</p>
+                        </div>
+                    </article>
+                    <!-- Card 4 -->
+                    <article class="menu-card">
+                        <svg width="42" height="42" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M4 12c0-4 3-7 8-7s8 3 8 7-3 7-8 7-8-3-8-7Z" fill="currentColor" opacity=".15"/><path d="M6 12c0-2.8 2.2-5 6-5s6 2.2 6 5-2.2 5-6 5-6-2.2-6-5Z" stroke="currentColor" stroke-width="1.2"/></svg>
+                        <div>
+                            <h3>Dimsum Bakar</h3>
+                            <p>Aroma smoky panggangan, mantap!</p>
+                        </div>
+                    </article>
+                    <!-- Card 5 -->
+                    <article class="menu-card">
+                        <svg width="42" height="42" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M4 12c0-4 3-7 8-7s8 3 8 7-3 7-8 7-8-3-8-7Z" fill="currentColor" opacity=".15"/><path d="M6 12c0-2.8 2.2-5 6-5s6 2.2 6 5-2.2 5-6 5-6-2.2-6-5Z" stroke="currentColor" stroke-width="1.2"/></svg>
+                        <div>
+                            <h3>Dimsum Goreng</h3>
+                            <p>Kulit renyah, isian lembut.</p>
+                        </div>
+                    </article>
+                    <!-- Card 6 -->
+                    <article class="menu-card">
+                        <svg width="42" height="42" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M4 12c0-4 3-7 8-7s8 3 8 7-3 7-8 7-8-3-8-7Z" fill="currentColor" opacity=".15"/><path d="M6 12c0-2.8 2.2-5 6-5s6 2.2 6 5-2.2 5-6 5-6-2.2-6-5Z" stroke="currentColor" stroke-width="1.2"/></svg>
+                        <div>
+                            <h3>Dimsum Cheese</h3>
+                            <p>Cheesy melt, favorit semua!</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="cta">
+                    <a class="btn btn-whatsapp" id="waBtn" target="_blank" rel="noopener" href="#">
+                        <!-- WhatsApp icon -->
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.1 24l1.7-6.3A10.9 10.9 0 1112 23c-1.9 0-3.7-.5-5.3-1.4L.1 24zm6.8-4.8c1.5.9 3.3 1.4 5.1 1.4a9 9 0 100-18 9 9 0 00-9 9c0 1.6.4 3.1 1.2 4.5l-.8 3 3.5-.9z"/><path d="M16.5 13.8c-.1-.1-.6-.4-1.1-.6-.5-.2-1-.1-1.2.1-.3.4-.5.7-.9.8-.4 0-.8-.3-1.3-.6-.8-.6-1.5-1.4-2-2.3-.2-.5 0-.8.2-1 .2-.2.3-.4.4-.6.1-.2 0-.4 0-.6l-.6-1.5c-.1-.3-.3-.5-.5-.5h-.5c-.2 0-.5.1-.7.4-.2.3-.9.9-.9 2.1 0 1.2.9 2.4 1 2.6.1.2 1.8 2.9 4.2 4 .6.3 1.1.5 1.5.6.6.2 1.2.2 1.7.1.5-.1 1.6-.7 1.8-1.4.2-.7.2-1.2.1-1.3 0-.1-.1-.2-.2-.3z"/></svg>                        Pesan via WhatsApp
+                    </a>
+                    <a class="btn btn-call" href="tel:+1234567890">
+                        <!-- phone icon -->
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.5 3 3.8 5.3 6.8 6.8l2.3-2.3c.3-.3.8-.4 1.2-.3 1.3.4 2.6.6 4 .6.6 0 1 .4 1 .9v3.6c0 .6-.4 1-1 1C10.8 22 2 13.2 2 2.9 2 2.4 2.4 2 3 2h3.6c.5 0 .9.4.9 1 0 1.4.2 2.7.6 4 .1.4 0 .8-.3 1.2l-2.2 2.6z"/></svg>                        Telepon Sekarang
+                    </a>
+                </div>
+
+                <p class="note">Cepat, hangat, dan halal — siap untuk acara kampus, arisan, ulang tahun, atau bekal harian!</p>
+
+                <div class="infobar" role="list" aria-label="Info kontak">
+                    <span class="chip" role="listitem">
+            <!-- location icon -->
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a8 8 0 018 8c0 5.3-8 12-8 12S4 15.3 4 10a8 8 0 018-8zm0 10.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5z"/></svg>
+            UMS Rappang
+          </span>
+                    <a class="chip" href="https://instagram.com/dim_8" target="_blank" rel="noopener">
+                        <!-- instagram icon -->
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm5 5a5 5 0 100 10 5 5 0 000-10zm6.5-.8a1.2 1.2 0 10-2.4 0 1.2 1.2 0 002.4 0zM12 9a3 3 0 110 6 3 3 0 010-6z"/></svg>                        @dim_8
+                    </a>
+                    <a class="chip" href="tel:+1234567890">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.5 3 3.8 5.3 6.8 6.8l2.3-2.3c.3-.3.8-.4 1.2-.3 1.3.4 2.6.6 4 .6.6 0 1 .4 1 .9v3.6c0 .6-.4 1-1 1C10.8 22 2 13.2 2 2.9 2 2.4 2.4 2 3 2h3.6c.5 0 .9.4.9 1 0 1.4.2 2.7.6 4 .1.4 0 .8-.3 1.2l-2.2 2.6z"/></svg>                        +123-456-7890
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            © <span id="year"></span> Dimsum Licious · 100% Daging Asli · Dibuat dengan ❤ di Sidrap
+        </div>
+    </footer>
+
+    <script>
+        // Ganti nomor WA di sini (gunakan kode negara tanpa tanda +) misal Indonesia 62
+        const WA_NUMBER = '1234567890'; // contoh placeholder
+        const WA_TEXT = encodeURIComponent('Halo Dimsum Licious (Dim_8), saya mau pesan dimsum.');
+        const waLink = `https://wa.me/${WA_NUMBER}?text=${WA_TEXT}`;
+        document.getElementById('waBtn').href = waLink;
+
+        // Tahun otomatis
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
